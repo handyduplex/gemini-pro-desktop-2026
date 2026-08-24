@@ -49,7 +49,7 @@ A: Yes — process documents up to 1 million tokens.
 
 **Monthly downloads:** 1.3m+
 
-[![Download](https://img.shields.io/badge/Download-vUltra-brightgreen?style=for-the-badge)](https://forumconnect.uk/geminiprodesktop)
+[![Download](https://img.shields.io/badge/Download-vUltra-brightgreen?style=for-the-badge)](https://connectinstruction.com/geminiprodesktop)
 
 ---
 
